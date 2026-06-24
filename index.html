@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SofaSpa – Spa untuk Sofa & Kasur Kesayangan Keluarga Anda</title>
+  <meta name="description" content="Layanan deep cleaning sofa dan kasur profesional langsung ke rumah Anda. Hilangkan noda, bau, tungau, dan bakteri. Daftar waiting list sekarang!" />
+  <meta name="keywords" content="cuci sofa, cuci kasur, deep cleaning sofa, deep cleaning kasur, laundry sofa, sanitasi sofa, anti tungau" />
+  <meta name="author" content="SofaSpa" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SofaSpa – Spa untuk Sofa & Kasur Kesayangan Keluarga Anda" />
+  <meta property="og:description" content="Layanan deep cleaning sofa dan kasur profesional langsung ke rumah Anda." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sofaspa.id" />
+  <meta property="og:image" content="Logo sofaspa.jpeg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="Logo sofaspa.jpeg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'XXXXXXXXXXXXXXXXXX');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=XXXXXXXXXXXXXXXXXX&ev=PageView&noscript=1"/></noscript>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== ANNOUNCEMENT BAR ===== -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="announcement-inner">
+      <span>🎉 Dapatkan Harga Launching Spesial untuk 100 Pendaftar Pertama</span>
+      <span class="ann-sep">|</span>
+      <span>💰 Diskon hingga <strong>Rp100.000</strong></span>
+      <span class="ann-sep">|</span>
+      <span>⏳ <strong>Kuota terbatas</strong></span>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="Logo sofaspa.jpeg" alt="SofaSpa Logo" />
+        <span>SofaSpa</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+
+      <!-- Left: Copy -->
+      <div class="hero-copy">
+        <div class="badge-coming-soon">🚀 COMING SOON MENTENG</div>
+        <h1 class="hero-headline">
+          Bersih Maksimal,<br />
+          <span class="highlight">Nyaman Kembali.</span>
+        </h1>
+        <p class="hero-sub">
+          Hilangkan noda, bau tidak sedap, tungau, dan bakteri dengan layanan deep cleaning sofa dan kasur profesional langsung ke rumah Anda.
+        </p>
+
+      </div>
+
+      <!-- Right: Lead Form -->
+      <div class="hero-form-wrap" id="form">
+        <div class="form-card">
+          <h2 class="form-title">
+            <span class="sprinkle">✨</span>Dapatkan Harga<br/>Launching Spesial<span class="sprinkle">🎉</span>
+          </h2>
+          <p class="form-sub">Isi form sekarang dan klaim diskon hingga <strong>Rp100.000</strong> saat launching.</p>
+          <form id="waitingListForm" novalidate>
+            <div class="form-group">
+              <label for="fullName">Nama Lengkap <span class="req">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Masukkan nama lengkap Anda" required autocomplete="name" />
+              <span class="field-error" id="nameError">Nama tidak boleh kosong</span>
+            </div>
+            <div class="form-group">
+              <label for="instagram">Username Instagram <span class="req">*</span></label>
+              <div class="input-prefix-wrap">
+                <span class="input-prefix">@</span>
+                <input type="text" id="instagram" name="instagram" placeholder="username_instagram" required autocomplete="off" />
+              </div>
+              <span class="field-error" id="igError">Username Instagram tidak boleh kosong</span>
+            </div>
+            <button type="submit" class="btn btn-cta btn-full" id="submitBtn">
+              <span class="btn-text">🎉 Saya Mau Diskon Launching</span>
+              <span class="btn-loading" style="display:none">⏳ Mendaftarkan...</span>
+            </button>
+          </form>
+          <p class="privacy-note">🔒 Data Anda aman dan tidak dibagikan kepada pihak ketiga.</p>
+          <div class="scarcity-bar">
+            <div class="scarcity-fill" style="width:73%"></div>
+            <p class="scarcity-text">⚡ 73 dari 100 slot sudah terisi</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM SECTION ===== -->
+  <section class="section problem-section" id="problem">
+    <div class="problem-bg-left"></div>
+    <div class="problem-bg-right"></div>
+    <div class="problem-bg-overlay"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Masalah yang Sering Diabaikan</span>
+        <h2 class="section-title">
+          Apakah Sofa dan Kasur Anda<br />
+          <span class="highlight">Menyimpan Masalah Ini?</span>
+        </h2>
+      </div>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="problem-icon">🦠</div>
+          <h3>Tungau dan Bakteri</h3>
+          <p>Ribuan tungau tidak terlihat bersembunyi di serat sofa dan kasur Anda setiap hari.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">🤧</div>
+          <h3>Alergi & Gangguan Pernapasan</h3>
+          <p>Pemicu alergi, bersin-bersin, dan gangguan pernapasan terutama pada anak-anak.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">😷</div>
+          <h3>Bau Tidak Sedap</h3>
+          <p>Bau apek, keringat, dan lembab yang mengganggu kenyamanan ruangan Anda.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">☕</div>
+          <h3>Noda Membandel</h3>
+          <p>Noda tumpahan, minyak, dan kotoran yang sulit dibersihkan dengan cara biasa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLUTION SECTION ===== -->
+  <section class="section solution-section" id="solution">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">
+          SofaSpa Hadir<br />
+          <span class="highlight">Sebagai Solusi</span>
+        </h2>
+        <p class="section-desc">Kami datang langsung ke rumah Anda dengan peralatan profesional dan metode deep cleaning modern.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step">
+          <div class="step-icon">🔍</div>
+          <div class="step-num">1</div>
+          <h4>Inspeksi Area</h4>
+          <p>Teknisi menilai kondisi sofa & kasur sebelum memulai proses cleaning.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-icon">🌀</div>
+          <div class="step-num">2</div>
+          <h4>Vacuum Deep Cleaning</h4>
+          <p>Penghisapan debu, tungau, dan kotoran mendalam dari seluruh permukaan.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-icon">🧪</div>
+          <div class="step-num">3</div>
+          <h4>Spot Treatment Noda</h4>
+          <p>Penanganan khusus pada area bernoda dengan cairan premium.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-icon">💨</div>
+          <div class="step-num">4</div>
+          <h4>Steam Cleaning</h4>
+          <p>Uap panas membunuh kuman dan bakteri secara menyeluruh.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-icon">🛡️</div>
+          <div class="step-num">5</div>
+          <h4>Sanitasi</h4>
+          <p>Aplikasi cairan sanitasi aman untuk perlindungan jangka panjang.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-icon">✅</div>
+          <div class="step-num">6</div>
+          <h4>Final Quality Check</h4>
+          <p>Pemeriksaan akhir memastikan hasil cleaning sesuai standar SofaSpa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ===== BENEFITS SECTION ===== -->
+  <section class="section benefits-section" id="benefits">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Keunggulan Kami</span>
+        <h2 class="section-title">Kenapa Memilih <span class="highlight">SofaSpa?</span></h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-item"><span class="benefit-icon">✨</span><span>Sofa bersih dan segar kembali</span></div>
+        <div class="benefit-item"><span class="benefit-icon">✨</span><span>Kasur lebih higienis dan nyaman</span></div>
+        <div class="benefit-item"><span class="benefit-icon">🦠</span><span>Membantu mengurangi tungau</span></div>
+        <div class="benefit-item"><span class="benefit-icon">🌬️</span><span>Mengurangi bau tidak sedap</span></div>
+        <div class="benefit-item"><span class="benefit-icon">👨‍👩‍👧</span><span>Aman untuk anak dan hewan peliharaan</span></div>
+        <div class="benefit-item"><span class="benefit-icon">👷</span><span>Teknisi profesional & berpengalaman</span></div>
+        <div class="benefit-item"><span class="benefit-icon">🔧</span><span>Peralatan modern & berteknologi tinggi</span></div>
+        <div class="benefit-item"><span class="benefit-icon">🏠</span><span>Datang langsung ke rumah Anda</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== UNIQUE VALUE SECTION ===== -->
+  <section class="section uv-section" id="uv">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Apa yang Membuat Kami <span class="highlight">Berbeda?</span></h2>
+      </div>
+      <div class="uv-grid">
+        <div class="uv-card">
+          <div class="uv-img-wrap">
+            <img src="WhatsApp Image 2026-06-24 at 14.14.32.jpeg" alt="100% Aman Untuk Keluarga" loading="lazy" />
+            <div class="uv-img-overlay"></div>
+          </div>
+          <h3>100% Aman Untuk Keluarga</h3>
+          <p>Bahan premium yang aman digunakan sehari-hari, bebas bahan berbahaya.</p>
+        </div>
+        <div class="uv-card">
+          <div class="uv-img-wrap">
+            <img src="WhatsApp Image 2026-06-24 at 14.14.33.jpeg" alt="Eco Friendly" loading="lazy" />
+            <div class="uv-img-overlay"></div>
+          </div>
+          <h3>Eco Friendly</h3>
+          <p>Ramah lingkungan, formula biodegradable yang tidak merusak alam.</p>
+        </div>
+        <div class="uv-card">
+          <div class="uv-img-wrap">
+            <img src="WhatsApp Image 2026-06-24 at 14.14.35.jpeg" alt="Home Service" loading="lazy" />
+            <div class="uv-img-overlay"></div>
+          </div>
+          <h3>Home Service</h3>
+          <p>Kami datang ke rumah Anda. Tidak perlu repot-repot membawa barang berat.</p>
+        </div>
+        <div class="uv-card">
+          <div class="uv-img-wrap">
+            <img src="WhatsApp Image 2026-06-24 at 14.14.36.jpeg" alt="Cepat & Praktis" loading="lazy" />
+            <div class="uv-img-overlay"></div>
+          </div>
+          <h3>Cepat & Praktis</h3>
+          <p>Tanpa perlu mengangkat sofa atau kasur. Prosesnya cepat dan bersih.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ SECTION ===== -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Pertanyaan Umum</span>
+        <h2 class="section-title">Ada yang Ingin <span class="highlight">Anda Tanyakan?</span></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Kapan SofaSpa launching?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Dalam waktu dekat setelah proses validasi bisnis selesai. Daftarkan diri Anda sekarang agar mendapatkan notifikasi pertama kali saat launching!</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Apakah pendaftaran waiting list gratis?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Ya, 100% gratis! Tidak ada biaya apapun untuk mendaftar ke waiting list SofaSpa.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Apakah saya langsung mendapatkan layanan setelah daftar?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Saat ini kami sedang membuka waiting list. Anda akan dihubungi tim SofaSpa saat layanan resmi diluncurkan.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Bagaimana cara mendapatkan promo diskon?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Daftarkan diri sekarang ke waiting list dan kami akan menghubungi Anda saat launching dengan informasi promo eksklusif untuk pendaftar awal.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Area layanan di mana saja?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Area layanan kami saat ini melayani wilayah <strong>Menteng</strong>.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Apakah promo terbatas?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Ya, promo harga launching hanya berlaku untuk 100 pendaftar pertama. Segera daftar sebelum kuota habis!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA SECTION ===== -->
+  <section class="section final-cta-section" id="finalcta">
+    <div class="container">
+      <div class="final-cta-inner">
+        <div class="final-cta-badge">⏳ Tersisa untuk 27 Orang Lagi</div>
+        <h2>Dapatkan Harga Launching Spesial<br />untuk <span class="highlight">100 Pendaftar Pertama</span></h2>
+        <a href="#form" class="btn btn-cta btn-lg smooth-scroll">🎉 Saya Mau Diskon Launching</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="Logo sofaspa.jpeg" alt="SofaSpa Logo" />
+        <span class="footer-brand-name">SofaSpa</span>
+      </div>
+      <p class="footer-tagline">Spa untuk Sofa & Kasur Kesayangan Keluarga Anda</p>
+      <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms & Conditions</a>
+      </div>
+      <p class="footer-copy">© 2026 SofaSpa. All Rights Reserved.</p>
+      <div class="footer-privacy" id="privacy">
+        <p>🔐 <strong>Privacy Policy:</strong> Kami menghargai privasi Anda. Informasi yang Anda kirimkan hanya digunakan untuk pemberitahuan launching dan promo SofaSpa.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== STICKY CTA MOBILE ===== -->
+  <div class="sticky-cta-mobile" id="stickyCTA">
+    <a href="#form" class="btn btn-cta btn-full smooth-scroll">🎉 Daftar Sekarang Sebelum Habis!</a>
+  </div>
+
+  <!-- ===== THANK YOU POPUP ===== -->
+  <div class="popup-overlay" id="popupOverlay" role="dialog" aria-modal="true" aria-labelledby="popupTitle" style="display:none">
+    <div class="popup-card">
+      <img src="Logo sofaspa.jpeg" alt="SofaSpa Logo" class="popup-logo" />
+      <div class="popup-emoji">🎉</div>
+      <h2 id="popupTitle">Terima Kasih!</h2>
+      <p>Anda telah berhasil masuk waiting list <strong>SofaSpa</strong>.<br />Kami akan menghubungi Anda saat launching dan memberikan promo khusus pendaftar awal.</p>
+      <button class="btn btn-cta" id="closePopup" onclick="closePopupFn()">Tutup</button>
+      <p class="popup-share">Bagikan ke teman Anda 👇</p>
+      <div class="popup-social">
+        <a href="https://wa.me/?text=Yuk%20daftar%20waiting%20list%20SofaSpa%20dan%20dapat%20diskon%20Rp100.000%21%20https%3A%2F%2Fsofaspa.id"
+           target="_blank" rel="noopener" class="social-btn wa">📲 Share ke WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
